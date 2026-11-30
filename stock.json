@@ -1,4 +1,11 @@
 {
- "updated": "2026-11-30T10:33+00:00",
- "items": []
+ "updated": "2026-11-30T23:41+00:00",
+ "items": [
+  {
+   "store": "Adafruit",
+   "model": "Pi 5 4GB",
+   "price": null,
+   "url": "https://rpilocator.com?vendor=adafruit&utm_source=feed&utm_medium=rss"
+  }
+ ]
 }
