@@ -1,4 +1,11 @@
 {
- "updated": "2026-12-18T08:54+00:00",
- "items": []
+ "updated": "2026-12-18T15:43+00:00",
+ "items": [
+  {
+   "store": "Adafruit",
+   "model": "Pi Zero 2 W",
+   "price": null,
+   "url": "https://rpilocator.com?vendor=adafruit&utm_source=feed&utm_medium=rss"
+  }
+ ]
 }
